@@ -68,6 +68,7 @@ Founded and scaled an AI solutions company serving clients across Government, Ed
 - **SaaS Engine:** Architected the multi-tenant "JackBot" engine with secure file analysis and ERP / WhatsApp integrations; 5 paying customers and 200%+ net revenue retention.
 - **[MHB Education](https://mhbeducation.com):** A multilingual educational consulting platform for managing universities, branches, content, and appointments.
 - **[Sayyad](https://sayyad.jack-ai.net):** A multi-tenant SaaS platform for money-transfer offices and businesses using WhatsApp, with group monitoring and automated exchange-rate broadcasts.
+- **[JCash](https://jcash.aljawhra.net/login):** Developed Aljawhra's remittance platform, with USDT balance top-ups from digital wallets via blockchain and remittances through transfer offices.
 
 ### E-Gate Group — Payment Solutions Architect (Contract)
 *Remote · Apr 2025 – May 2025*
