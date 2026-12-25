@@ -66,6 +66,8 @@ Founded and scaled an AI solutions company serving clients across Government, Ed
 - **Government:** Delivered the *Consular AI Assistant* for the Syrian Embassy in Doha — handling 55+ daily inquiries, saving ~60% of staff time, with full voice support and an official letter of recognition.
 - **Education:** Deployed AI support agents for UHA University and ABC Horizon Academy (with Zoho CRM integration), automating student inquiries and feeding enrollment-ready leads to admissions.
 - **SaaS Engine:** Architected the multi-tenant "JackBot" engine with secure file analysis and ERP / WhatsApp integrations; 5 paying customers and 200%+ net revenue retention.
+- **[MHB Education](https://mhbeducation.com):** A multilingual educational consulting platform for managing universities, branches, content, and appointments.
+- **[Sayyad](https://sayyad.jack-ai.net):** A multi-tenant SaaS platform for money-transfer offices and businesses using WhatsApp, with group monitoring and automated exchange-rate broadcasts.
 
 ### E-Gate Group — Payment Solutions Architect (Contract)
 *Remote · Apr 2025 – May 2025*
