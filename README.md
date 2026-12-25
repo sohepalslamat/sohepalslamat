@@ -1,10 +1,10 @@
-# Sohaib Al Salamat
+# Sohaib Alslamat
 
-**CTO & AI Architect · Founder of JackAI Nexus · Fintech & Full-Stack Engineer**
+**Founder & CEO, JackAI · AI Architect · Building Enterprise AI Agents, SaaS & Fintech Platforms**
 
 📍 Istanbul, Turkey
 
-High-impact CTO and AI Architect with 10+ years of experience building scalable AI and Fintech ecosystems. I turn complex business goals into secure, production-grade architectures — from autonomous AI agents and multi-tenant SaaS to Web3 payment systems. I lead distributed engineering teams, bridge deep-tech innovation (LLMs, RAG, Web3) with measurable growth, and ship products with 99.9% availability and real ROI. Alongside building, I teach web development to 500+ students through my Udemy courses and YouTube channel.
+I'm the founder of JackAI, an entrepreneur and AI architect with a background in physics and software engineering. At JackAI, my team and I build AI assistants that handle customer questions, book appointments and help staff manage everyday requests. Over more than a decade, I've worked on financial platforms and led engineering for Malath App as CTO. I also share what I learn about building a company and adopting AI through podcast conversations and writing.
 
 ---
 
@@ -32,7 +32,8 @@ High-impact CTO and AI Architect with 10+ years of experience building scalable 
   <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
 </p>
 
-**AI & LLMs:** OpenAI APIs · LlamaIndex · RAG · AI Agent Architecture · LLMOps · Prompt Engineering
+**AI & LLMs:** OpenAI APIs · LlamaIndex · RAG · AI Agent Architecture · LLMOps · Prompt Engineering · MCP · Speech-to-text
+
 **Fintech & Web3:** Payment Gateways · Smart Contracts (Web3.js / Wagmi) · WalletConnect · Shopify API
 
 ---
@@ -41,9 +42,9 @@ High-impact CTO and AI Architect with 10+ years of experience building scalable 
 
 - **Email:** sohep.alslamat91@gmail.com
 - **Phone:** +90 531 080 03 34
-- **LinkedIn:** [linkedin.com/in/sohep-alslamat](https://www.linkedin.com/in/sohep-alslamat)
+- **LinkedIn:** [linkedin.com/in/sohaibalslamat](https://www.linkedin.com/in/sohaibalslamat)
 - **GitHub:** [github.com/sohepalslamat](https://github.com/sohepalslamat)
-- **YouTube:** [VuangoSimplyLearning](https://www.youtube.com/VuangoSimplyLearning)
+- **YouTube:** [Sohaib Alslamat](https://www.youtube.com/@sohaibalslamat)
 - **Udemy:** [udemy.com/user/sohepalslamat](https://www.udemy.com/user/sohepalslamat/)
 - **Company:** [jack-ai.net](https://jack-ai.net) · [nexus.jack-ai.net](https://nexus.jack-ai.net)
 
@@ -52,9 +53,9 @@ High-impact CTO and AI Architect with 10+ years of experience building scalable 
 ## 💼 Work Experience
 
 ### Malath App — Chief Technology Officer (CTO) & AI Architect
-*Remote · Dec 2024 – Present*
+*Remote · Dec 2024 – May 2026*
 
-Leading technical strategy and the product roadmap for a comprehensive digital platform with enterprise-grade scalability and security.
+Led technical strategy and the product roadmap for a comprehensive digital platform with enterprise-grade scalability and security.
 - Defined and governed the full-stack architecture, enabling rapid iteration while maintaining 99.9% system uptime.
 - Embedded context-aware AI to turn the platform into an intelligent expert system, directly improving user retention.
 - Managed resource allocation, hiring, code-quality standards, and compliance protocols.
@@ -113,21 +114,21 @@ Complex EdTech and data-visualization solutions for global clients on the Vue/Nu
 
 ## 🌱 Community & Open Source
 
-- **Educator:** Instructor on Udemy and YouTube ([VuangoSimplyLearning](https://www.youtube.com/VuangoSimplyLearning)), simplifying complex web concepts for **500+ students**.
-- **Open Source:** Author and maintainer of [vue-sfp-services](https://github.com/sohepalslamat/vue-sfp-services) — a Vue.js services package that simplifies pagination, search, and filtering with ready-to-use services and components.
+- **Educator:** Instructor on Udemy and YouTube ([Sohaib Alslamat](https://www.youtube.com/@sohaibalslamat)), simplifying complex web concepts for **500+ students**.
+- **Open Source:** JackAI projects include [Shared Workspace MCP](https://github.com/jack-ai-net/shared-workspace-mcp) for handing work between AI apps and [STT MCP](https://github.com/jack-ai-net/stt-mcp) for Arabic-friendly audio transcription.
 
 ---
 
 ## 🧰 Skills
 
-**Leadership:** Technology Strategy · Product Roadmap · Risk Management · Agile/Scrum · Team Mentorship
-**Front-end:** JavaScript · TypeScript · Vue.js · Nuxt 3 · React.js · Next.js · Redux · Pinia · Composition API · Vite · Webpack · PWA · SSR · Vuetify · Bootstrap · SCSS/CSS · HTML5
-**Back-end:** Python · Django (DRF) · Flask · Node.js · Express · NestJS · RESTful APIs
-**AI / LLMs:** OpenAI APIs · LlamaIndex · RAG · AI Agents · LLMOps · Prompt Engineering
-**Fintech / Web3:** Payment Gateways · Smart Contracts · Web3.js / Wagmi · WalletConnect · Shopify API
-**Databases:** PostgreSQL · MySQL · MongoDB · Redis
-**Infrastructure:** AWS · Docker · CI/CD · Linux Administration · Nginx / Apache · DNS · System Security
-**Other:** Git · PyQt5 · SEO
+- **Leadership:** Technology Strategy · Product Roadmap · Risk Management · Agile/Scrum · Team Mentorship
+- **AI / LLMs:** AI architecture · AI agents · MCP · OpenAI APIs · RAG · LlamaIndex · Speech-to-text · LLMOps · Prompt Engineering
+- **Front-end:** JavaScript · TypeScript · Vue.js · Nuxt 3 · React.js · Next.js · Redux · Pinia · Composition API · Vite · Webpack · PWA · SSR · Vuetify · Bootstrap · SCSS/CSS · HTML5
+- **Back-end:** Python · Django (DRF) · Flask · Node.js · Express · NestJS · RESTful APIs
+- **Fintech / Web3:** Payment Gateways · Smart Contracts · Web3.js / Wagmi · WalletConnect · Shopify API
+- **Databases:** PostgreSQL · MySQL · MongoDB · Redis
+- **Infrastructure:** AWS · Docker · CI/CD · Linux Administration · Nginx / Apache · DNS · System Security
+- **Other:** Git · PyQt5 · SEO
 
 ---
 
