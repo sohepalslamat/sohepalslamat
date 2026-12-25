@@ -32,7 +32,7 @@ I'm the founder of JackAI, an entrepreneur and AI architect with a background in
   <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
 </p>
 
-**AI & LLMs:** OpenAI APIs · LlamaIndex · RAG · AI Agent Architecture · LLMOps · Prompt Engineering · MCP · Speech-to-text
+**AI & LLMs:** AI Systems Integration · AI Workflow Automation · AI Agent Architecture · MCP · OpenAI APIs · RAG · LlamaIndex · Speech-to-text · LLMOps · Prompt Engineering
 
 **Fintech & Web3:** Payment Gateways · Smart Contracts (Web3.js / Wagmi) · WalletConnect · Shopify API
 
@@ -122,7 +122,7 @@ Complex EdTech and data-visualization solutions for global clients on the Vue/Nu
 ## 🧰 Skills
 
 - **Leadership:** Technology Strategy · Product Roadmap · Risk Management · Agile/Scrum · Team Mentorship
-- **AI / LLMs:** AI architecture · AI agents · MCP · OpenAI APIs · RAG · LlamaIndex · Speech-to-text · LLMOps · Prompt Engineering
+- **AI / LLMs:** AI systems integration · AI workflow automation · AI architecture · AI agents · MCP · OpenAI APIs · RAG · LlamaIndex · Speech-to-text · LLMOps · Prompt Engineering
 - **Front-end:** JavaScript · TypeScript · Vue.js · Nuxt 3 · React.js · Next.js · Redux · Pinia · Composition API · Vite · Webpack · PWA · SSR · Vuetify · Bootstrap · SCSS/CSS · HTML5
 - **Back-end:** Python · Django (DRF) · Flask · Node.js · Express · NestJS · RESTful APIs
 - **Fintech / Web3:** Payment Gateways · Smart Contracts · Web3.js / Wagmi · WalletConnect · Shopify API
