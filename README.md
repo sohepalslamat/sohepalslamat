@@ -41,7 +41,6 @@ I'm the founder of JackAI, an entrepreneur and AI architect with a background in
 ## 📫 Contact
 
 - **Email:** sohep.alslamat91@gmail.com
-- **Phone:** +90 531 080 03 34
 - **LinkedIn:** [linkedin.com/in/sohaibalslamat](https://www.linkedin.com/in/sohaibalslamat)
 - **GitHub:** [github.com/sohepalslamat](https://github.com/sohepalslamat)
 - **YouTube:** [Sohaib Alslamat](https://www.youtube.com/@sohaibalslamat)
