@@ -44,7 +44,7 @@ I'm the founder of JackAI, an entrepreneur and AI architect with a background in
 - **LinkedIn:** [linkedin.com/in/sohaibalslamat](https://www.linkedin.com/in/sohaibalslamat)
 - **GitHub:** [github.com/sohepalslamat](https://github.com/sohepalslamat)
 - **YouTube:** [Sohaib Alslamat](https://www.youtube.com/@sohaibalslamat)
-- **Udemy:** [udemy.com/user/sohepalslamat](https://www.udemy.com/user/sohepalslamat/)
+- **Udemy:** [udemy.com/user/shyb-lslmt](https://www.udemy.com/user/shyb-lslmt/)
 - **Company:** [jack-ai.net](https://jack-ai.net) · [nexus.jack-ai.net](https://nexus.jack-ai.net)
 
 ---
